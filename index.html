@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сапёр</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="controls">
+            <div id="status">
+                <span id="mines-left">3</span> мин осталось | 
+                <span id="timer">00:00</span>
+            </div>
+            <div id="difficulty">
+                <button onclick="startGame(5, 5, 3)">Новичок</button>
+                <button onclick="startGame(10, 10, 10)">Любитель</button>
+                <button onclick="startGame(20, 20, 40)">Профессионал</button>
+            </div>
+        </div>
+        <div id="board"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

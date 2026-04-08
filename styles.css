@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#game-container {
+    text-align: center;
+}
+
+#controls {
+    margin-bottom: 10px;
+}
+
+#board {
+    display: grid;
+    gap: 2px;
+}
+
+.cell {
+    width: 30px;
+    height: 30px;
+    background-color: #ddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.cell.revealed {
+    background-color: #aaa;
+}
+
+.cell.flagged {
+    background-color: #ffcc00;
+}
+
+.cell.mine {
+    background-color: red;
+}
+
+.cell:hover {
+    background-color: #ccc;
+}
+
+#difficulty button {
+    margin: 0 5px;
+}
